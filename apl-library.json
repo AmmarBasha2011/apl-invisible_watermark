@@ -1,0 +1,20 @@
+{
+  "name": "invisible_watermark",
+  "package": "invisible-watermark",
+  "version": "1.0.0",
+  "title": "مكتبة invisible_watermark — مكتبة imwatermark للغة APL للغة APL",
+  "description": "مكتبة imwatermark للغة APL. كلمات عربية للغة APL تلف حزمة imwatermark.",
+  "entry": "invisible_watermark_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "invisible-watermark"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "invisible_watermark"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-invisible_watermark"
+}
